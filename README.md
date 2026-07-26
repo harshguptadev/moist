@@ -1,4 +1,4 @@
-# MOIST - Multi-source Optical and Integrated SAR Technology
+# MOIST - Moderate Optical resolution Interferrometric Satellite Tracker
 
 ## What is this?
 A satellite data pipeline that pulls Sentinel-1 SAR & Sentinel-2 optical data over an agricultural region(Tungabhadra) via Google Earth Engine, computes vegetation and moisture indices monthly across the kharif season, and generates a composite stress score that can feed into crop classification and irrigation advisory models.
