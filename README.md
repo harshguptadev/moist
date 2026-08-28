@@ -3,9 +3,6 @@
 ## What is this?
 A satellite data pipeline that pulls Sentinel-1 SAR & Sentinel-2 optical data over an agricultural region(Tungabhadra) via Google Earth Engine, computes vegetation and moisture indices monthly across the kharif season, and generates a composite stress score that can feed into crop classification and irrigation advisory models.
 
-## Background
-This was built during a hackathon attempt for ISRO Bhartiya Antariksh Hackathon as an attempt to the problem statement : AI-Driven Automated Crop type, Moisture Stress Detection and irrigation advisory Across Growth Stages Using Moderate Resolution Spectral Signatures.
-
 ## Region of Interest
 Tungabhadra Command Area- [WEST, SOUTH, EAST, NORTH = 76.2, 15.1, 76.8, 15.5], 
 This area has a well developed canal system with over 3+ crops grown over the same patch of land making it most viable option for this study.
